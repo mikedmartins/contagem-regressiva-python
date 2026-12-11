@@ -17,7 +17,7 @@
 ## Como executar
 
 ```bash
-python contagemRegressiva.py
+python src/contagem_regressiva.py
 ```
 
 ## Licença
